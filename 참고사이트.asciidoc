@@ -1,0 +1,8 @@
+= tutorial
+
+* https://www.tutorialspoint.com/elasticsearch/index.htm
+
+= Elasticsearch with Java
+* http://www.baeldung.com/elasticsearch-java
+* https://www.elastic.co/blog/found-java-clients-for-elasticsearch
+* https://www.ibm.com/developerworks/library/j-use-elasticsearch-java-apps/index.html
