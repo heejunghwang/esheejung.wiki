@@ -6,3 +6,6 @@
 * http://www.baeldung.com/elasticsearch-java
 * https://www.elastic.co/blog/found-java-clients-for-elasticsearch
 * https://www.ibm.com/developerworks/library/j-use-elasticsearch-java-apps/index.html
+
+= INSERT INTO LOGSTASH SELECT DATA FROM DATABASE
+https://www.elastic.co/blog/logstash-jdbc-input-plugin
