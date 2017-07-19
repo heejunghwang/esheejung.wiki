@@ -9,3 +9,6 @@
 
 = INSERT INTO LOGSTASH SELECT DATA FROM DATABASE
 https://www.elastic.co/blog/logstash-jdbc-input-plugin
+
+= Playing HTTP Tricks with Nginx
+https://www.elastic.co/blog/playing-http-tricks-nginx
