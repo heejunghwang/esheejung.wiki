@@ -78,3 +78,5 @@ https://www.elastic.co/webinars/getting-started-logstash
 
 * Improved Text Scoring with BM25 (DE)
 https://www.elastic.co/videos/improved-text-scoring-with-bm25-german
+
+*  https://www.youtube.com/watch?v=PpX7J-G2PEo
