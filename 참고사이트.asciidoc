@@ -18,3 +18,9 @@ http://elasticsearch-cheatsheet.jolicode.com/#links
 
 = 모니터링
 http://bigdesk.org/
+
+= tips
+https://logz.io/blog/elasticsearch-cheat-sheet/
+http://asquera.de/opensource/2012/11/25/elasticsearch-pre-flight-checklist/
+https://www.loggly.com/blog/nine-tips-configuring-elasticsearch-for-high-performance/
+https://stefanprodan.com/2016/elasticsearch-cluster-with-docker/
