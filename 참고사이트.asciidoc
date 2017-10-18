@@ -15,3 +15,6 @@ https://www.elastic.co/blog/playing-http-tricks-nginx
 
 = 실전 매뉴얼
 http://elasticsearch-cheatsheet.jolicode.com/#links
+
+= 모니터링
+http://bigdesk.org/
